@@ -436,27 +436,27 @@ function App() {
             <div className="mt-16 grid gap-px bg-[#0a0a0a]/15 sm:grid-cols-2 lg:grid-cols-4">
               <ServiceCard
                 number="01"
-                icon={<Film size={25} strokeWidth={1.5} />}
-                title="Edição & Colorização"
-                text="Ritmo narrativo, montagem e color grading no Pacote Adobe para filmes, TV, institucionais e digital."
+                icon={<Crosshair size={25} strokeWidth={1.5} />}
+                title="Captação"
+                text="Fotografia, vídeo, som direto, gravação de foleys e imagens aéreas com drone."
               />
               <ServiceCard
                 number="02"
-                icon={<Headphones size={25} strokeWidth={1.5} />}
-                title="Áudio & Sound Design"
-                text="Mixagem, masterização, foley, SFX e trilhas sonoras no padrão de cinema e streaming."
+                icon={<Film size={25} strokeWidth={1.5} />}
+                title="Edição"
+                text="Edição de vídeo, colorização, edição de áudio, masterização, letterings, textos e finalização completa."
               />
               <ServiceCard
                 number="03"
-                icon={<Sparkles size={25} strokeWidth={1.5} />}
-                title="IA Generativa"
-                text="Mídias sintéticas, áudio e influenciadores virtuais integrados a um fluxo de pós-produção autoral."
+                icon={<Headphones size={25} strokeWidth={1.5} />}
+                title="Produção Musical"
+                text="Gravação de voz, criação de instrumentais, mixagem, masterização e distribuição de músicas nas plataformas."
               />
               <ServiceCard
                 number="04"
-                icon={<Crosshair size={25} strokeWidth={1.5} />}
-                title="Drone & Ao Vivo"
-                text="Operação de drone de alta precisão, filmagem e transmissões ao vivo para eventos e marcas."
+                icon={<Sparkles size={25} strokeWidth={1.5} />}
+                title="IA Generativa"
+                text="Criação de histórias, personagens, músicas, roteiros, vídeos, clipes e muito mais."
               />
             </div>
           </div>
