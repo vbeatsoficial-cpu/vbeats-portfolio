@@ -103,7 +103,7 @@ const timelineItems = [
     'right',
   ],
   ['2020 - Atual',  'VBeats Produções', 'CEO, Produtor Musical, Gerenciamento de mídias, Editor de vídeo e Criativos', 'VBeats Oficial, LouvAI Oficial, Time do Alto', 'left'],
-  ['2020 — Atual', 'G Pixels Audiovisual', 'Editor de Vídeo e Pós-Produtor de Áudio', 'Transmissões ao vivo e conteúdo de marca', 'Record Entretenimento, Band RJ, Arquidiocese do Rio e Univer Vídeo', 'right'],
+  ['2020 — Atual', 'G Pixels Audiovisual', 'Editor de Vídeo e Pós-Produtor de Áudio,Transmissões ao vivo e conteúdo de marca', 'Record Entretenimento, Band RJ, Arquidiocese do Rio e Univer Vídeo', 'right'],
   ['2019 — 2021', 'Prefeitura do Rio de Janeiro', 'Cinegrafista', 'Captação e cobertura audiovisual do chefe do executivo em tempo integral', 'left'],
 ] as const;
 
