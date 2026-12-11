@@ -753,7 +753,7 @@ function ServiceCard({
           <img
             src={image}
             alt=""
-            className="pointer-events-none absolute inset-0 h-full w-full object-cover grayscale opacity-20 transition-opacity duration-300 group-hover:opacity-0"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover grayscale opacity-40 transition-opacity duration-300 group-hover:opacity-0"
           />
         ) : null}
         <div className="relative z-10">
