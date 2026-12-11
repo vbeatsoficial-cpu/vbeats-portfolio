@@ -439,24 +439,28 @@ function App() {
                 icon={<Crosshair size={25} strokeWidth={1.5} />}
                 title="Captação"
                 text="Fotografia, vídeo, som direto, gravação de foleys e imagens aéreas com drone."
+                image="/captacao.jpg"
               />
               <ServiceCard
                 number="02"
                 icon={<Film size={25} strokeWidth={1.5} />}
                 title="Edição"
                 text="Edição de vídeo, colorização, edição de áudio, masterização, letterings, textos e finalização completa."
+                image="/video-editing.jpeg"
               />
               <ServiceCard
                 number="03"
                 icon={<Headphones size={25} strokeWidth={1.5} />}
                 title="Produção Musical"
                 text="Gravação de voz, criação de instrumentais, mixagem, masterização e distribuição de músicas nas plataformas."
+                image="/prodmus.jpeg"
               />
               <ServiceCard
                 number="04"
                 icon={<Sparkles size={25} strokeWidth={1.5} />}
                 title="IA Generativa"
                 text="Criação de histórias, personagens, músicas, roteiros, vídeos, clipes e muito mais."
+                image="/iaia.png"
               />
             </div>
           </div>
@@ -729,18 +733,37 @@ function ProjectCard({
   );
 }
 
-function ServiceCard({ number, icon, title, text }: { number: string; icon: ReactNode; title: string; text: string }) {
+function ServiceCard({
+  number,
+  icon,
+  title,
+  text,
+  image,
+}: {
+  number: string;
+  icon: ReactNode;
+  title: string;
+  text: string;
+  image?: string;
+}) {
   return (
     <Reveal className="h-full">
-      <article className="group flex h-full min-h-[295px] flex-col justify-between bg-[#f7f5f0] p-7 transition-colors hover:bg-[#ff9d01] md:p-8">
-        <div>
+      <article className="group relative flex h-full min-h-[295px] flex-col justify-between overflow-hidden bg-[#f7f5f0] p-7 transition-colors hover:bg-[#ff9d01] md:p-8">
+        {image ? (
+          <img
+            src={image}
+            alt=""
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover grayscale opacity-20 transition-opacity duration-300 group-hover:opacity-0"
+          />
+        ) : null}
+        <div className="relative z-10">
           <div className="mb-12 flex items-start justify-between">
             <span className="text-[10px] font-bold tracking-[0.18em] text-[#d97900] group-hover:text-[#0a0a0a]">{number}</span>
             <span className="text-[#d97900] transition-transform group-hover:rotate-12 group-hover:text-[#0a0a0a]">{icon}</span>
           </div>
           <h3 className="max-w-[190px] font-display text-2xl uppercase leading-[0.95] tracking-[-0.05em]">{title}</h3>
         </div>
-        <p className="mt-8 text-sm leading-6 text-[#71717a] transition-colors group-hover:text-[#0a0a0a]/75">{text}</p>
+        <p className="relative z-10 mt-8 text-sm leading-6 text-[#52525b] transition-colors group-hover:text-[#0a0a0a]/75">{text}</p>
       </article>
     </Reveal>
   );
