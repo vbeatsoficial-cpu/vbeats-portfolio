@@ -211,7 +211,7 @@ function App() {
 
       <main>
         <section id="inicio" className="relative flex min-h-screen items-end overflow-hidden px-6 pb-16 pt-40 md:px-12 md:pb-24 lg:px-20">
-          <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/fundo-hero.jpg')" }} />
+          <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/fundo-hero.png')" }} />
           <div className="hero-vignette absolute inset-0" />
           <div className="grid-lines absolute inset-0 opacity-30" />
           <div className="noise absolute inset-0 opacity-30" />
