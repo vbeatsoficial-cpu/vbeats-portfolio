@@ -761,9 +761,9 @@ function ServiceCard({
             <span className="text-[10px] font-bold tracking-[0.18em] text-[#d97900] group-hover:text-[#0a0a0a]">{number}</span>
             <span className="text-[#d97900] transition-transform group-hover:rotate-12 group-hover:text-[#0a0a0a]">{icon}</span>
           </div>
-          <h3 className="max-w-[190px] font-display text-2xl uppercase leading-[0.95] tracking-[-0.05em]">{title}</h3>
+          <h3 className="max-w-[190px] font-display text-2xl font-bold uppercase leading-[0.95] tracking-[-0.05em] text-[#0a0a0a]">{title}</h3>
         </div>
-        <p className="relative z-10 mt-8 text-sm leading-6 text-[#52525b] transition-colors group-hover:text-[#0a0a0a]/75">{text}</p>
+        <p className="relative z-10 mt-8 text-sm font-bold leading-6 text-[#18181b] transition-colors group-hover:text-[#0a0a0a]">{text}</p>
       </article>
     </Reveal>
   );
