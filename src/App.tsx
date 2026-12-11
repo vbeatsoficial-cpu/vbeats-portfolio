@@ -96,14 +96,15 @@ const timelineItems = [
   ['2023', 'MGE Studios', 'Editor Técnico de Áudio', 'Produções distribuídas na Netflix', 'right'],
   ['2022 — 2025', 'Libas Criações', 'Filmmaker, Editor e Pós-Produtor', 'Cinema e televisão', 'left'],
   [
-    '2020 — Atual',
-    'VBeats Produções',
-    'Editor, Produtor Independente e Gestor',
-    'Record Entretenimento, TV Globo RJ, Band RJ, Arquidiocese do Rio e Univer Vídeo',
+    '2022 — Atual',
+    'BM Filmes',
+    'Diretor de Imagens, Videomaker, Operador de Drone',
+    'Estúdios Globo Rio, Bienal do Livro, TIM, SporTV',
     'right',
   ],
-  ['2020 — Atual', 'G Pixels Audiovisual', 'Editor de Vídeo e Pós-Produtor de Áudio', 'Transmissões ao vivo e conteúdo de marca', 'left'],
-  ['2019 — 2021', 'Prefeitura do Rio de Janeiro', 'Cinegrafista', 'Captação e cobertura audiovisual', 'right'],
+  ['2020 - Atual',  'VBeats Produções', 'CEO, Produtor Musical, Gerenciamento de mídias, Editor de vídeo e Criativos', 'VBeats Oficial, LouvAI Oficial, Time do Alto', 'left'],
+  ['2020 — Atual', 'G Pixels Audiovisual', 'Editor de Vídeo e Pós-Produtor de Áudio', 'Transmissões ao vivo e conteúdo de marca', 'Record Entretenimento, Band RJ, Arquidiocese do Rio e Univer Vídeo', 'right'],
+  ['2019 — 2021', 'Prefeitura do Rio de Janeiro', 'Cinegrafista', 'Captação e cobertura audiovisual do chefe do executivo em tempo integral', 'left'],
 ] as const;
 
 function App() {
