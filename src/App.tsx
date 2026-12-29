@@ -281,14 +281,30 @@ function App() {
                 }
                 description="Uma rede de clientes e parceiros que confia no olhar, na técnica e na entrega da VBeats Produções."
               />
-              <Reveal delay={0.1} className="lg:max-w-2xl">
+                            <Reveal delay={0.1} className="w-full lg:max-w-2xl">
                 <div className="grid grid-cols-2 gap-px bg-white/10 sm:grid-cols-3">
-                  {partners.map((partner) => (
+                  {[
+                    { name: 'Prefeitura do Rio', logo: '/prefeitura.png' },
+                    { name: 'Centro de Operações Rio', logo: '/cor.png' },
+                    { name: 'Estúdios Globo', logo: '/globo.png' },
+                    { name: 'BM Filmes', logo: '/bmfilmes.png' },
+                    { name: 'CazéTV', logo: '/cazetv.png' },
+                    { name: 'Seriella', logo: '/seriella.png' },
+                    { name: 'Record TV', logo: '/recordtv.png' },
+                    { name: 'Record Entretenimento', logo: '/recordentretenimento.png' },
+                    { name: 'G Pixels Audiovisual', logo: '/gpixels.png' },
+                    { name: 'Zarpow Mídia', logo: '/zarpow.png' },
+                    { name: 'Capobianco Cirurgia Plástica', logo: '/capobianco.png' },
+                  ].map((partner) => (
                     <div
-                      key={partner}
-                      className="flex min-h-[92px] items-center bg-[#141414] px-4 py-5 text-[10px] font-bold uppercase leading-4 tracking-[0.12em] text-white/65 transition-colors hover:bg-[#ff9d01] hover:text-[#0a0a0a] md:px-5"
+                      key={partner.name}
+                      className="group flex min-h-[92px] items-center justify-center bg-[#141414] px-4 py-5 transition-colors hover:bg-[#ff9d01] md:px-5"
                     >
-                      {partner}
+                      <img
+                        src={partner.logo}
+                        alt={partner.name}
+                        className="max-h-10 max-w-full object-contain opacity-75 transition-all duration-300 group-hover:opacity-100 group-hover:brightness-0"
+                      />
                     </div>
                   ))}
                 </div>
