@@ -295,6 +295,7 @@ function App() {
                     { name: 'G Pixels Audiovisual', logo: '/gpixels.png' },
                     { name: 'Zarpow Mídia', logo: '/zarpow.png' },
                     { name: 'Capobianco Cirurgia Plástica', logo: '/capobianco.png' },
+                    { name: 'MGE Studios', logo: '/mgestudios.png' },
                   ].map((partner) => (
                     <div
                       key={partner.name}
