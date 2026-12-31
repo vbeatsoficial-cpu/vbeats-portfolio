@@ -197,13 +197,13 @@ export const projects: Project[] = [
   },
   {
     id: 'link-podcast-luciana-gimenez',
-    title: 'Luciana Gimenez no Link Podcast',
+    title: 'Link Podcast',
     category: 'TV e Podcasts',
     client: 'Link Podcast / Fabíola Gadelha (com G Pixels Audiovisual)',
     videoId: '3-3j1-MWg7E',
     duration: '1h39',
     format: '16:9',
-    description: 'Episódio completo do Link Podcast com apresentação de Fabíola Gadelha e entrevista com Luciana Gimenez.',
+    description: 'Atuamos na produção audiovisual do Link Podcast, produto da Record Entretenimento, em parceria com a G Pixels Audiovisual',
     credits: 'Captação, operação técnica e pós-produção audiovisual.',
     thumbnail: 'https://img.youtube.com/vi/3-3j1-MWg7E/maxresdefault.jpg',
     fallbackThumbnail: 'https://img.youtube.com/vi/3-3j1-MWg7E/hqdefault.jpg',
@@ -244,4 +244,5 @@ export const partners = [
   'G Pixels Audiovisual',
   'Zarpow Mídia',
   'Capobianco Cirurgias Plásticas',
+  'MGE Studios',
 ];
