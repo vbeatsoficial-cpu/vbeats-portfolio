@@ -1,7 +1,8 @@
 export type ProjectCategory =
   | 'Cinema & Streaming'
   | 'Propagandas'
-  | 'Clipes & Eventos';
+  | 'Clipes & Eventos'
+  | 'TV e Podcasts';
 
 export type ProjectFormat = '16:9' | '9:16';
 
@@ -33,6 +34,7 @@ export const projectCategories: Array<'Todos' | ProjectCategory> = [
   'Cinema & Streaming',
   'Propagandas',
   'Clipes & Eventos',
+  'TV e Podcasts',
 ];
 
 export const projects: Project[] = [
@@ -194,18 +196,18 @@ export const projects: Project[] = [
     embedUrl: 'https://www.youtube.com/embed/OPsRx6kqA2s?autoplay=1',
   },
   {
-    id: 'cha-de-revelacao',
-    title: 'Chá de Revelação',
-    category: 'Clipes & Eventos',
-    client: 'Fabíola Gadelha (com G Pixels Audiovisual)',
-    videoId: 'RxLM-9E61b8',
-    duration: '+5h',
+    id: 'link-podcast-luciana-gimenez',
+    title: 'Luciana Gimenez no Link Podcast',
+    category: 'TV e Podcasts',
+    client: 'Link Podcast / Fabíola Gadelha (com G Pixels Audiovisual)',
+    videoId: '3-3j1-MWg7E',
+    duration: '1h39',
     format: '16:9',
-    description: 'Cobertura completa da grande festa de chá de revelação da apresentadora Fabíola Gadelha, com mais de 5 horas de duração.',
-    credits: 'Captação de vídeo, edição ao vivo e estrutura para streaming.',
-    thumbnail: 'https://img.youtube.com/vi/RxLM-9E61b8/maxresdefault.jpg',
-    fallbackThumbnail: 'https://img.youtube.com/vi/RxLM-9E61b8/hqdefault.jpg',
-    embedUrl: 'https://www.youtube.com/embed/RxLM-9E61b8?autoplay=1',
+    description: 'Episódio completo do Link Podcast com apresentação de Fabíola Gadelha e entrevista com Luciana Gimenez.',
+    credits: 'Captação, operação técnica e pós-produção audiovisual.',
+    thumbnail: 'https://img.youtube.com/vi/3-3j1-MWg7E/maxresdefault.jpg',
+    fallbackThumbnail: 'https://img.youtube.com/vi/3-3j1-MWg7E/hqdefault.jpg',
+    embedUrl: 'https://www.youtube.com/embed/3-3j1-MWg7E?autoplay=1',
   },
 ];
 
